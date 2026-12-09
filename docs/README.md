@@ -1,35 +1,12 @@
 # Baithul Madeena Documentation
 
-Start with the repository-level [AGENTS.md](../AGENTS.md).
+## Start here
 
-## Architecture
+- [Project status](project-status.md): implemented feature areas, current repository snapshot, local checks, and limitations.
+- [Root README](../README.md): repository layout and quick local startup.
+- [Backend README](../backend/README.md): Laravel stack, configuration, API overview, and backend commands.
+- [Frontend README](../frontend/README.md): Angular stack, dev server, API proxy, and frontend commands.
 
-- [Architecture](architecture.md)
-- [Security](security.md)
-- [Testing](testing.md)
-- [Development Workflow](development-workflow.md)
+## Archived design material
 
-## Domain
-
-- [Domain Model](domain/domain-model.md)
-- [Property & Leasing](domain/property-and-leasing.md)
-- [Payments & Accounting](domain/payments-accounting.md)
-- [Maintenance & Inventory](domain/maintenance-inventory.md)
-
-## Backend
-
-- [Backend Guidelines](backend/backend-guidelines.md)
-- [API Conventions](backend/api-conventions.md)
-- [Database Guidelines](backend/database-guidelines.md)
-
-## Frontend
-
-- [Frontend Guidelines](frontend/frontend-guidelines.md)
-
-## AI
-
-- [AI Guidelines](ai/ai-guidelines.md)
-
-## Reference
-
-- [Glossary](glossary.md)
+The documents under [`superpowers/plans/`](superpowers/plans/) and [`superpowers/specs/`](superpowers/specs/) record implementation plans and requirements written in November 2026. Treat them as historical design material; verify current behavior against the backend and frontend source.

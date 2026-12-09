@@ -14,3 +14,4 @@ login
 docs/*
 *.md
 !README.md
+!docs/project-status.md
