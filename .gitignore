@@ -15,3 +15,8 @@ docs/*
 *.md
 !README.md
 !docs/project-status.md
+!docs/superpowers/
+!docs/superpowers/specs/
+!docs/superpowers/specs/2026-12-09-property-rooms-design.md
+!docs/superpowers/plans/
+!docs/superpowers/plans/2026-12-09-property-rooms.md
