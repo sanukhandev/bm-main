@@ -3,6 +3,7 @@
 ## Start here
 
 - [Project status](project-status.md): implemented feature areas, current repository snapshot, local checks, and limitations.
+- [Business user guide](user-guide/index.md): English workflow guides served in the authenticated application Help area at `/app/faq`; Zaakiy can explain the same instructions in English, Arabic, or Malayalam.
 - [Root README](../README.md): repository layout and quick local startup.
 - [Backend README](../backend/README.md): Laravel stack, configuration, API overview, and backend commands.
 - [Frontend README](../frontend/README.md): Angular stack, dev server, API proxy, and frontend commands.
