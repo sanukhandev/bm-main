@@ -8,6 +8,9 @@
 - [Backend README](../backend/README.md): Laravel stack, configuration, API overview, and backend commands.
 - [Frontend README](../frontend/README.md): Angular stack, dev server, API proxy, and frontend commands.
 
+- [Zaakiy operations](zaakiy.md): access, responses and conversation behavior.
+- [Release safety](dev-release-safety.md): application backups and migration precautions.
+
 ## Archived design material
 
 The documents under [`superpowers/plans/`](superpowers/plans/) and [`superpowers/specs/`](superpowers/specs/) record implementation plans and requirements written in November 2026. Treat them as historical design material; verify current behavior against the backend and frontend source.
