@@ -10,6 +10,12 @@ Zaakiy provides branch-scoped ERP questions, business guidance, reports and revi
 - A confirmation card expires after 15 minutes. Confirming it rechecks the user's current permission and validates branch records. Customer creation produces an active record with identity verification pending.
 - Opening a prefilled form does not save a record. Complete and save it in the ERP screen.
 
+## Response and query behavior
+
+Simple English customer, owner, tenant and vendor count questions in a new conversation use the authorized branch count directly, without a Gemini request. Active counts are supported. Customer totals include all non-deleted statuses, and role counts may overlap. The response omits duplicate metric cards for these quick answers.
+
+Filtered, compound, non-English and follow-up questions use the normal assistant planner. Answers should lead with the result and include essential units, dates and caveats. Customer counts still require `customers.manage`.
+
 ## Conversation history
 
 New conversations record the user's current branch permissions. If permissions are removed, affected conversations are hidden from the history list and cannot be opened or continued. Start a new conversation with the current permissions. The user can still delete an inaccessible conversation by its ID.
